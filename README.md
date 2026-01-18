@@ -1,6 +1,6 @@
 # Tarpaulin — Building an App (Flask API) ✅
 
-Short Flask-based REST API used for CS493, Cloud Application Development, final project. The app supports user management, avatar uploads to Google Cloud Storage, course management, and enrollment. It uses Google Cloud Datastore for storage and Auth0 for JWT-based authentication.
+Short Flask-based REST API used for CS493, Cloud Application Development, final project. This app is a lightweight course management tool that’s an “alternative” to Canvas. Tarpaulin supports user management, avatar uploads to Google Cloud Storage, course management, and enrollment. It uses Google Cloud Datastore for storage and Auth0 for JWT-based authentication.
 
 ---
 
